@@ -1,14 +1,13 @@
-*{html{
-
-scroll-behavior:smooth;
-
-}
-
+*{
 margin:0;
 padding:0;
 box-sizing:border-box;
-
 }
+
+html{
+scroll-behavior:smooth;
+}
+
 
 body{
 
@@ -690,4 +689,147 @@ font-size:14px;
 
 opacity:.7;
 
+}@media (max-width: 600px) {
+
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 90%;
+    margin: auto;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+}@media (max-width: 600px){
+
+    nav{
+        padding:20px;
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .logo{
+        font-size:28px;
+    }
+
+    ul{
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+
+    .hero{
+        flex-direction:column;
+        padding:40px 20px;
+        text-align:center;
+    }
+
+    .content{
+        width:100%;
+    }
+
+    .content h1{
+        font-size:42px;
+    }
+
+    .content p{
+        font-size:16px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .image{
+        width:100%;
+        margin-top:40px;
+    }
+
+
+    .about{
+        flex-direction:column;
+        padding:50px 20px;
+        gap:40px;
+        text-align:center;
+    }
+
+    .about-image,
+    .about-text{
+        width:100%;
+    }
+
+    .about-text h2{
+        font-size:38px;
+    }
+
+
+    .menu{
+        padding:50px 20px;
+    }
+
+    .menu h2{
+        font-size:38px;
+    }
+
+    .menu-container{
+        grid-template-columns:1fr;
+    }
+
+
+    .gallery{
+        padding:50px 20px;
+    }
+
+    .gallery h2{
+        font-size:38px;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr;
+    }
+
+
+    .reserve{
+        flex-direction:column;
+        padding:50px 20px;
+        gap:40px;
+    }
+
+    .reserve-content,
+    .reservation-form{
+        width:100%;
+    }
+
+    .reserve-content h2{
+        font-size:38px;
+    }
+
+
+    footer h2{
+        font-size:32px;
+    }
+
+    .footer-links{
+        flex-direction:column;
+        gap:20px;
+    }
 }
